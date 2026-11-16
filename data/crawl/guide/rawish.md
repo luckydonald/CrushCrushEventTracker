@@ -337,7 +337,8 @@ Here you can find a list of all past events. You can use it to get an idea of wh
 2026/08/13-2026/08/19: Time Warp Event (Polly) (rerun #1)  
 2026/09/10-2026/09/16: School Spirit (Ling Ling)  
 2026/10/15-2026/10/19: Wild West Event (Dakota)  
-2026/10/29-2026/11/02: Spooky Event (Cassia) (rerun #4)
+2026/10/29-2026/11/02: Spooky Event (Cassia) (rerun #4)  
+2026/11/19-2026/11/24: High Fantasy Event (Zugorra)
 
 When do I unlock hobby X? (2022-2024)
 
@@ -9157,7 +9158,7 @@ Jobs
 Bold text indicates highest rank required.  
 
 * Lv 8 Dog Walker: Dog Lover, Dog Leasher, Leash Lengthener, Park Wanderer, Puddle Peruser, Stop 'N Sniffer, Poop Scooper, **Sudden Sprinter**, Paw Washer, Post Walk Snuggler
-* Lv 4 Fisher: Gone Fishin, Fish Finder, Fishmonger, **Fishing For Compliments**, Bait and Switcher, Big Tuna, Bass Pro, Extreme Angler, Shark Wrangler, Deadliest Catcher
+* Lv 4 Fisher: Gone Fishin', Fish Finder, Fishmonger, **Fishing For Compliments**, Bait and Switcher, Big Tuna, Bass Pro, Extreme Angler, Shark Wrangler, Deadliest Catcher
 * Lv 2 Mascot: Costume Cleaner, **Sign Holder**, Crowd Counselor, Hype-Person, Life-Sized Animal Plush, Picture Poser, High-Five Giver, Shirt Launcher, Cutest Celebrity, Mascot Whisperer
 * Lv 5 Animal Trainer: Treat Dispenser, Tennis Ball Juggler, Sit Stay Scholar, Paw Shaker, **Roll Over Reviewer**, Making Fetch Happen, Pawsitive Reinforcer, Off-Leash Enthusiast, Agility Coach, Ulti-mutt Dog Trainer
 * Lv 1 Paleontologist: **Intern**, Field Worker, Rock Reviewer, Fossil Finder, Dig Site Supervisor, Skeleton Sorter, Relic Reconstructor, Dino Exhibit Designer, Extinct Animal Expert, Dr. Grant
